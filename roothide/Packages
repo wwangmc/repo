@@ -82,3 +82,19 @@ MD5sum: c0719974fbeec8a57e8cc6b0c2524fed
 SHA1: 523679891b941263b935d8dd75c420f7c4039cf1
 SHA256: 1edf89ec087b32728d4ad9d69056613b683802e820439fa8a5230d0cdccb5814
 
+Package: com.example.batchcontrol
+Name: BatchControl
+Description: Relay WebSocket popup commands over LAN UDP multicast on iOS.
+Maintainer: Developer
+Author: Developer
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm64e
+Version: 0.3.2
+Installed-Size: 497
+Filename: ./debs/com.example.batchcontrol_0.3.2_iphoneos-arm64e.deb
+Size: 166514
+MD5sum: 3432940de1721888203cf0ffacf4e7dc
+SHA1: 7581df8a203107b18280e52c0619aa2227d598cd
+SHA256: 7dcd23909cc65de402e2e5e030d5db8933c384582940e4879d67a52c94f0cfb1
+

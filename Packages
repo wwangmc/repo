@@ -302,6 +302,22 @@ MD5sum: aeb5041b4ae952376dca957ff369280d
 SHA1: c75feec96cfabb9f6a5434456bb0add3e438d6b4
 SHA256: b9e9c853634b368771ca815092c49c48f0bd4d6563ec9661322b5b8be4e7ebd9
 
+Package: com.example.batchcontrol
+Name: BatchControl
+Description: Relay WebSocket popup commands over LAN UDP multicast on iOS.
+Maintainer: Developer
+Author: Developer
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm
+Version: 0.3.2
+Installed-Size: 497
+Filename: ./debs/com.example.batchcontrol_0.3.2_iphoneos-arm.deb
+Size: 166492
+MD5sum: e5c95995786e6f4fa83ceb8ab4e9f49f
+SHA1: 536134202396d1d94227e8170b51a039458cc5ee
+SHA256: d2e78bb6c945f232e031735158e4b0395e9d6ac1e235a7227eb78321352c6807
+
 Package: com.example.quietphone
 Name: QuietPhone
 Description: Software ringer and media silence for jailbroken iOS
