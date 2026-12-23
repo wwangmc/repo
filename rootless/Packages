@@ -168,6 +168,22 @@ MD5sum: bfd8a8d32576820b6c7b31d2a985f03a
 SHA1: 3fc726163cef31035679bc8873cfb658c40c6ee0
 SHA256: 4b09497755aef285af07ff5dcbacee172cd75b31f4ec51c974f5b34d5c6765bc
 
+Package: com.example.batchcontrol
+Name: BatchControl
+Description: Relay WebSocket popup commands over LAN UDP multicast on iOS.
+Maintainer: Developer
+Author: Developer
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm64
+Version: 0.3.3
+Installed-Size: 497
+Filename: ./debs/com.example.batchcontrol_0.3.3_iphoneos-arm64.deb
+Size: 168030
+MD5sum: 0b695055d99d0176c9a1cac890a7e671
+SHA1: e87fbc73bd5d925ccff003569482bb4eec9dec99
+SHA256: c3b34e3936ac3837463a098175c4004951047ee5eca655ecab4191162b4eaac6
+
 Package: com.example.quietphone
 Name: QuietPhone
 Description: Software ringer and media silence for Dopamine
