@@ -66,3 +66,19 @@ Tag: role::hacker
 Author: ww
 Name: mks
 
+Package: com.example.batchcontrol
+Name: BatchControl
+Description: Relay WebSocket popup commands over LAN UDP multicast on iOS.
+Maintainer: Developer
+Author: Developer
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm64e
+Version: 0.3.1
+Installed-Size: 497
+Filename: ./debs/com.example.batchcontrol_0.3.1_iphoneos-arm64e.deb
+Size: 166512
+MD5sum: c0719974fbeec8a57e8cc6b0c2524fed
+SHA1: 523679891b941263b935d8dd75c420f7c4039cf1
+SHA256: 1edf89ec087b32728d4ad9d69056613b683802e820439fa8a5230d0cdccb5814
+

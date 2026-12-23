@@ -136,6 +136,22 @@ Description: An awesome MobileSubstrate tweak!
 Author: ww
 Name: tweak_gpt
 
+Package: com.example.batchcontrol
+Name: BatchControl
+Description: Relay WebSocket popup commands over LAN UDP multicast on iOS.
+Maintainer: Developer
+Author: Developer
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm64
+Version: 0.3.1
+Installed-Size: 497
+Filename: ./debs/com.example.batchcontrol_0.3.1_iphoneos-arm64.deb
+Size: 166632
+MD5sum: cbe65757fc8b6f5862782ff280561487
+SHA1: 34f2c554307e053404e06d37958547a48d6dd329
+SHA256: 9cf39f3f539e83cb597ce85cff76e30b3c4e66609944b2e4ec83c8d799732980
+
 Package: com.example.quietphone
 Name: QuietPhone
 Description: Software ringer and media silence for Dopamine
