@@ -114,3 +114,19 @@ MD5sum: 6993c662357c07134a41664940897283
 SHA1: 74c100915219dc694846221c66562629d7938cc5
 SHA256: c8c11965f33fad8e8c2c2e92f377a097831c4a6cc5f6ae5447c5420e81c30cc3
 
+Package: com.csmk.tweakgpt
+Name: tweak_gpt
+Description: An awesome MobileSubstrate tweak!
+Maintainer: ww
+Author: ww
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.3
+Installed-Size: 165
+Filename: ./debs/com.csmk.tweakgpt_0.0.3_iphoneos-arm64e.deb
+Size: 7222
+MD5sum: cb54247c318c6cccdecc4b41ae0f0e2b
+SHA1: 621108daa8df0807037c55f0f2e5e8780babe460
+SHA256: 365f8595a8b38eecbfc7edfb5c1dd6d8cf7854126df907087e4008886ac88699
+

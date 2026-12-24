@@ -812,3 +812,19 @@ Priority: important
 Multi-Arch: foreign
 Description: standard Windows compression tool
 
+Package: com.csmk.tweakgpt
+Name: tweak_gpt
+Description: An awesome MobileSubstrate tweak!
+Maintainer: ww
+Author: ww
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm
+Version: 0.0.3
+Installed-Size: 165
+Filename: ./debs/com.csmk.tweakgpt_0.0.3_iphoneos-arm.deb
+Size: 7542
+MD5sum: 358e82a2191ebdd6f231bca57022a391
+SHA1: 541c563d16d15b508039cc11b87bfadaae5fb013
+SHA256: 94129c3a69286f1904266f5d3a262abc8365155186598818c14acd55e6b63113
+
