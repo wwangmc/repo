@@ -152,6 +152,22 @@ MD5sum: 3fb851e516b7cc446a4e6de1816150c9
 SHA1: 5cb7309c57301df6b367e0512533026cd0f55f07
 SHA256: 8200bdbee51401423910230eecea800f61c963d702cdfacd6364a7c14192e338
 
+Package: com.csmk.tweakgpt
+Name: tweak_gpt
+Description: An awesome MobileSubstrate tweak!
+Maintainer: ww
+Author: ww
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 0.0.3
+Installed-Size: 165
+Filename: ./debs/com.csmk.tweakgpt_0.0.3_iphoneos-arm64.deb
+Size: 7290
+MD5sum: 5f187bf2ca586d194362e60237c322b7
+SHA1: 68a3b4f5d759f99b2e2660a90c4ee0c5fd8f9bf0
+SHA256: 5a89fa82d6a73bfee5fcb48da35c449417aad5e2a95e5231cce24c7ea9ec5eae
+
 Package: com.example.batchcontrol
 Name: BatchControl
 Description: Relay WebSocket popup commands over LAN UDP multicast on iOS.
