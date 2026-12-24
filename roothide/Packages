@@ -114,6 +114,22 @@ MD5sum: 6993c662357c07134a41664940897283
 SHA1: 74c100915219dc694846221c66562629d7938cc5
 SHA256: c8c11965f33fad8e8c2c2e92f377a097831c4a6cc5f6ae5447c5420e81c30cc3
 
+Package: com.example.batchcontrol
+Name: BatchControl
+Description: Relay WebSocket popup commands over LAN UDP multicast on iOS.
+Maintainer: Developer
+Author: Developer
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm64e
+Version: 0.3.4
+Installed-Size: 497
+Filename: ./debs/com.example.batchcontrol_0.3.4_iphoneos-arm64e.deb
+Size: 167966
+MD5sum: 0b013e08a2343a600de907fb1e90bf00
+SHA1: cf0bc840feae8e7727dd188c763f0bb700c55a8a
+SHA256: 3a0f2a2d5f3137598258cc9162925cd7820c90749f2c99a1b4d8a4fff3482f69
+
 Package: com.csmk.tweakgpt
 Name: tweak_gpt
 Description: An awesome MobileSubstrate tweak!
