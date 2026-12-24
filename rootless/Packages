@@ -136,6 +136,22 @@ Description: An awesome MobileSubstrate tweak!
 Author: ww
 Name: tweak_gpt
 
+Package: com.csmk.tweakgpt
+Name: tweak_gpt
+Description: An awesome MobileSubstrate tweak!
+Maintainer: ww
+Author: ww
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 0.0.2
+Installed-Size: 165
+Filename: ./debs/com.csmk.tweakgpt_0.0.2_iphoneos-arm64.deb
+Size: 4038
+MD5sum: 3fb851e516b7cc446a4e6de1816150c9
+SHA1: 5cb7309c57301df6b367e0512533026cd0f55f07
+SHA256: 8200bdbee51401423910230eecea800f61c963d702cdfacd6364a7c14192e338
+
 Package: com.example.batchcontrol
 Name: BatchControl
 Description: Relay WebSocket popup commands over LAN UDP multicast on iOS.
