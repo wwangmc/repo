@@ -561,3 +561,19 @@ SHA1: 0b9db8e0c923fec6a6be35979545b29be90caf6b
 SHA256: 57d91e64cae5166589e6766b7aae793a78c8c493f2e7b5cb1714a8641f914f50
 Depiction: https://wwangmc.github.io/repo/rootless/#gptfiltersync
 
+Package: com.csmk.tweakgpt
+Name: tweak_gpt
+Description: An awesome MobileSubstrate tweak!
+Maintainer: ww
+Author: ww
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 0.0.4
+Installed-Size: 165
+Filename: ./debs/com.csmk.tweakgpt_0.0.4_iphoneos-arm64.deb
+Size: 7356
+MD5sum: 944bc8e2c7ef529094b7a34a84915f64
+SHA1: f034bce83d26b10da5ff178f61a2a3a16583ca55
+SHA256: f526517f230e16c4cb6c9de528ac5c8120d192d446537d1a3058aec46321a234
+
